@@ -25,6 +25,21 @@ Python, Django, Flask, PostgreSQL, HTML, CSS,
 JavaScript, Node.js, Flutter, Dart, Docker,
 Kubernetes, OpenShift et GitHub Actions.
 
+## Fonctionnalités principales
+
+- Gestion des utilisateurs
+- Gestion des demandes.
+- Suivi des interventions.
+- Gestion des notifications.
+
+## Environnement de développement
+
+```bash
+git --version
+bash --version
+code --version
+```
+
 ## Statut
 
-Projet en cours de développement.
+Projet **en cours de développement**.
