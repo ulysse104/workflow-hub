@@ -1,0 +1,26 @@
+
+# Fichiers système Windows
+desktop.ini
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node.js
+node_modules/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
